@@ -13,20 +13,25 @@ export const Hero = () => {
           transition={{ duration: 0.5 }}
         >
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6">
-            Clinix Agent Hub
+            ChartingAI
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-10 max-w-2xl mx-auto">
-            AI agents that cut clicks, speed notes, and elevate patient care.
+            AI-powered medical charting that cuts clicks, speeds notes, and elevates patient care.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Link to="/login">
+            <Link to="/signup">
               <Button size="lg" className="gap-2 group">
                 Get Started
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </Link>
-            <Link to="/marketplace">
+            <Link to="/login">
+              <Button size="lg" variant="outline" className="gap-2">
+                Sign In
+              </Button>
+            </Link>
+            <Link to="/marketplace-new">
               <Button size="lg" variant="outline" className="gap-2">
                 <Store className="w-4 h-4" />
                 Explore Marketplace

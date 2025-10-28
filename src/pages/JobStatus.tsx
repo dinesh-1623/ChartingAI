@@ -32,7 +32,7 @@ const JobStatus = () => {
   return (
     <>
       <Helmet>
-        <title>Job Status - Clinix Agent Hub</title>
+        <title>Job Status - ChartingAI</title>
         <meta name="description" content="View the status of your transcription job." />
       </Helmet>
 

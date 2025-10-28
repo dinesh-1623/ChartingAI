@@ -10,14 +10,21 @@ export const Navbar = () => {
           <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center transition-transform group-hover:scale-105">
             <Stethoscope className="w-5 h-5 text-primary-foreground" />
           </div>
-          <span className="font-semibold text-lg">Clinix</span>
+          <span className="font-semibold text-lg">ChartingAI</span>
         </Link>
         
-        <Link to="/login">
-          <Button variant="outline" size="sm">
-            Login
-          </Button>
-        </Link>
+        <div className="flex items-center gap-2">
+          <Link to="/login">
+            <Button variant="ghost" size="sm">
+              Sign In
+            </Button>
+          </Link>
+          <Link to="/signup">
+            <Button size="sm">
+              Sign Up
+            </Button>
+          </Link>
+        </div>
       </div>
     </nav>
   );

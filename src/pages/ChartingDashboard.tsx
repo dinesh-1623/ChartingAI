@@ -80,7 +80,7 @@ const ChartingDashboard = () => {
   return (
     <>
       <Helmet>
-        <title>AI Medical Charting Agent - Clinix Agent Hub</title>
+        <title>AI Medical Charting Agent - ChartingAI</title>
         <meta name="description" content="Upload or record consultations to auto-generate clinical notes and structured charts." />
       </Helmet>
 

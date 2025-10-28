@@ -5,8 +5,8 @@ import type { Role } from "@/types";
 
 const Dashboard = () => {
   const navigate = useNavigate();
-  const [role] = useLocalStorage<Role | null>("clinix.role", null);
-  const [email] = useLocalStorage<string | null>("clinix.email", null);
+  const [role] = useLocalStorage<Role | null>("chartingai.role", null);
+  const [email] = useLocalStorage<string | null>("chartingai.email", null);
 
   useEffect(() => {
     if (!role) {

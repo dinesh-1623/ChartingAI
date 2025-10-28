@@ -9,10 +9,10 @@ const Landing = () => {
   return (
     <>
       <Helmet>
-        <title>Clinix Agent Hub - AI Agents for Healthcare</title>
+        <title>ChartingAI - AI-Powered Medical Charting</title>
         <meta
           name="description"
-          content="AI agents that cut clicks, speed notes, and elevate patient care. Transform your healthcare workflow with intelligent automation."
+          content="AI-powered medical charting that cuts clicks, speeds notes, and elevates patient care. Transform your healthcare workflow with intelligent automation."
         />
       </Helmet>
       <div className="min-h-screen">

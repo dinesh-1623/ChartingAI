@@ -45,8 +45,8 @@ const Marketplace = () => {
   return (
     <>
       <Helmet>
-        <title>Agent Marketplace - Clinix Agent Hub</title>
-        <meta name="description" content="Explore and launch AI agents that automate healthcare workflows." />
+        <title>Agent Marketplace - ChartingAI</title>
+        <meta name="description" content="Explore and launch AI agents that automate medical charting workflows." />
       </Helmet>
       
       <div className="min-h-screen bg-background">
@@ -60,7 +60,7 @@ const Marketplace = () => {
                 Agent Marketplace
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl">
-                Explore and launch AI agents that automate healthcare workflows.
+                Explore and launch AI agents that automate medical charting workflows.
               </p>
             </div>
 
